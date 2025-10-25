@@ -1,4 +1,3 @@
-Welcome to the architect-awesome wiki!
 # Requires: Run as Administrator
 
 Write-Host "=== Enabling LAN File Sharing for Win10/Win11 ===" -ForegroundColor Cyan
